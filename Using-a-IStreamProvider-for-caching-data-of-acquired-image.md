@@ -23,4 +23,4 @@ _twain32 = _container.CreateInstance<Twain32>();
 _twain32.Acquire();
 ```
 
-For more details see a Saraff.Twain.Sample2 ([release:119812](release_119812)).
+For more details see a [[Saraff.Twain.NET CS Samples | content/Saraff.Twain.Samples.zip]].
