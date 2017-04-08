@@ -21,13 +21,13 @@ Saraff.Twain.NET is the skillful scanning component which allows you to control 
 * **CLR v4.0**: .net 4.0 / 4.5 / 4.6
 ## System requirements: 
 * .NET Framework
-# Supported platforms:
+## Supported platforms:
 * Windows 2000 / XP / 2003 / Vista / 2008 / 7 / 8 / 10, 32-bit / 64-bit
 * Linux (was tested on Lubuntu 14.04 LTS x86_32)
 
 [NuGet package](https://www.nuget.org/packages/Saraff.Twain/) is available.
 
-#  Samples:
+##  Samples:
 * [[Saraff.Twain.NET CS Samples | content/Saraff.Twain.Samples.zip]] **(UPDATED. 04.06.2016)** (Simple, Advanced and Console Samples)
 * [[Saraff.Twain.NET Vb.net Samples | content/Saraff.Twain.VbSamples.zip]] **(UPDATED. 05.06.2016)** (Simple and Advanced Samples)
 * [[Saraff.Twain.NET WPF Samples | content/Saraff.Twain.WpfSamples.zip]] **(UPDATED. 22.10.2016)** (Simple, Advanced and Advanced Async Samples)
