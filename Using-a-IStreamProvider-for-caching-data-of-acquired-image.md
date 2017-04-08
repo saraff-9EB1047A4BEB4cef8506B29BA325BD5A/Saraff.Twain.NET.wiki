@@ -12,7 +12,7 @@ internal sealed class StreamProvider:Component, IStreamProvider {
 
 ```c#
 _container = new ServiceContainer();
-_container.Bind(typeof(IStreamProvider),typeof(StreamProvider));
+_container.Bind<IStreamProvider, StreamProvider>();
 
 // ...
 
