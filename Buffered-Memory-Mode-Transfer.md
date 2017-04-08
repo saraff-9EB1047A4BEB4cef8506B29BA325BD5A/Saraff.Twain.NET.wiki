@@ -53,7 +53,7 @@ private void _twain32_MemXferEvent(object sender,Twain32.MemXferEventArgs e) {
                     case 8:
                     case 24:
                         if(e.ImageInfo.PixelType==TwPixelType.Palette) {
-                            Color _color=this._palette.Colors[e.ImageMemXfer.ImageData[_rowOffset+_colOffset];
+                            Color _color=this._palette.Colors[e.ImageMemXfer.ImageData[_rowOffset+_colOffset]];
                             this._stream.Write(new byte[] { _color.R,_color.G,_color.B },0,3);
                         } else {
                             this._stream.Write(e.ImageMemXfer.ImageData,_rowOffset+_colOffset,_bytesPerPixel);
