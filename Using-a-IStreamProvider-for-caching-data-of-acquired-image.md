@@ -11,7 +11,11 @@ internal sealed class StreamProvider:Component, IStreamProvider {
 ```
 
 ```c#
-_container = new ServiceContainer();
+using IoC = Saraff.IoC;
+
+//...
+
+_container = new IoC.ServiceContainer();
 _container.Bind<IStreamProvider, StreamProvider>();
 
 // ...
