@@ -42,3 +42,33 @@ Saraff.Twain.NET is the skillful scanning component which allows you to control 
 
 **Figure 1 - Saraff.Twain.Sample2 on Windows 7**
 
+# TWAIN Specification 
+Saraff.Twain.NET implements [TWAIN 2.3 Specification](http://www.twain.org/specification/). Explanation of [specification](http://www.twain.org/specification/) is not the purpose of this project. Here will be explained features of the implementation of TWAIN specification.
+
+# Contents
+* Introduction
+	* [Elements of TWAIN](Elements-of-TWAIN)
+	* [Installation of the Data Source Manager](Installation-of-the-Data-Source-Manager)
+	* [Samples](Samples)
+* [Minimal implementation](Minimal-implementation)
+* Advanced Implementation
+	* Capabilities
+		* [Strongly typed accessing to a capabilities](Strongly-typed-accessing-to-a-capabilities)
+		* [General (not strongly typed) accessing to a capabilities](General-(not-strongly-typed)-accessing-to-a-capabilities)
+			* [Capability Containers](Capability-Containers)
+			* [Custom capability](Custom-capability)
+			* [String values](String-values)
+	* [Image Layout](Image-Layout)
+	* [Alternative User Interfaces](Alternative-User-Interfaces)
+	* [Options for Transferring Data](Options-for-Transferring-Data)
+		* [Native Mode Transfer](Native-Mode-Transfer)
+			* [Using a IStreamProvider for caching data of acquired image](Using-a-IStreamProvider-for-caching-data-of-acquired-image)
+		* [Disk File Mode Transfer](Disk-File-Mode-Transfer)
+		* [Buffered Memory Mode Transfer](Buffered-Memory-Mode-Transfer)
+		* [Buffered Memory Mode Transfer With File Format](Buffered-Memory-Mode-Transfer-With-File-Format)
+	* [Cancel scanning](Cancel-scanning)
+	* [Color Information for an Image](Color-Information-for-an-Image)
+	* [Image Information and Extended Image Information](Image-Information-and-Extended-Image-Information)
+* [Use TWAIN 2.x](Use-TWAIN-2.x)
+
+_If you notice an error, please let me know about it._
