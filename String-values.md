@@ -9,7 +9,7 @@ There are four types of TWAIN strings defined for developer use:
 ```c#
 //Author
 if((this._twain32.IsCapSupported(TwCap.Author)&TwQC.Set)!=0) {
-    this._twain32.SetCap(TwCap.Author,"SARAFF".PadRight(128,'\0')/**TW_STR128**/); //The Author of the image.
+    this._twain32.SetCap(TwCap.Author,"SARAFF".PadRight(128,'\0')/*TW_STR128*/); //The Author of the image.
 }
 ```
 
