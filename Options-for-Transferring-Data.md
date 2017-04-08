@@ -4,7 +4,9 @@ There are three modes defined by TWAIN for transferring data:
 * Native
 * Disk File
 * Buffered Memory
+
 A DS is required to support Native and Buffered Memory transfers.
+
 Get a list of supported transfer modes as follows:
 
 ```c#
