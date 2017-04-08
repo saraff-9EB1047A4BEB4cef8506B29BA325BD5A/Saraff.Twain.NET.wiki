@@ -1,6 +1,5 @@
 # Saraff.Twain.NET
 Saraff.Twain.NET is the skillful scanning component which allows you to control work of flatbed scanner, web and digital camera and any other TWAIN device from .NET environment. You can use this library in your programs written in any programming languages compatible with .NET technology.
-
 ## Features:
 * TWAIN specification 1.x / 2.x compatible
 * Programming environments: .NET Framework 2.0 or higher, WPF 3.5 or higher
@@ -14,18 +13,14 @@ Saraff.Twain.NET is the skillful scanning component which allows you to control 
 * Retrieve the extended image information from scanner (barcode, patch code info, etc)
 * Control advanced capabilities of TWAIN devices (rotation of images, scaling of images, filters of images, paper handling, the patch code detection and etc)
 * Save acquired images as BMP, JPEG, PNG, GIF, TIFF files
-
 ## Saraff.Twain.NET was tested and has examples of use for:
 * Microsoft Visual C# 2005 / 2008 / 2010 / 2015
 * Microsoft Visual Basic - VB.NET 2005 / 2008 / 2010 / 2015
-
 ## Supported frameworks: 
 * **CLR v2.0**: .net 2.0 / 3.0 / 3.5
 * **CLR v4.0**: .net 4.0 / 4.5 / 4.6
-
 ## System requirements: 
 * .NET Framework
-
 # Supported platforms:
 * Windows 2000 / XP / 2003 / Vista / 2008 / 7 / 8 / 10, 32-bit / 64-bit
 * Linux (was tested on Lubuntu 14.04 LTS x86_32)
