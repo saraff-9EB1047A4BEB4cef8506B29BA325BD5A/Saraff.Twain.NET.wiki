@@ -9,7 +9,7 @@ public interface ICapability<T> {
     T GetDefault();
     void Set(T value);
     void SetConstraint(T value);
-    void SetConstraint(params T[]() value);
+    void SetConstraint(params T[] value);
     void SetConstraint(Twain32.Range value);
     void SetConstraint(Twain32.Enumeration value);
     void Reset();
@@ -21,12 +21,12 @@ public interface ICapability<T> {
 ```c#
 public interface ICapability2<T> {
     Twain32.Enumeration Get();
-    object[]() GetCurrentArray();
-    object[]() GetDefaultArray();
+    object[] GetCurrentArray();
+    object[] GetDefaultArray();
     void Set(T value);
-    void Set(params T[]() value);
+    void Set(params T[] value);
     void SetConstraint(T value);
-    void SetConstraint(params T[]() value);
+    void SetConstraint(params T[] value);
     void SetConstraint(Twain32.Range value);
     void SetConstraint(Twain32.Enumeration value);
     void Reset();
