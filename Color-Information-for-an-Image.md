@@ -12,6 +12,6 @@ this._palette=this._twain32.Palette.Get();
 ```
 
 ```c#
-Color _color=this._palette.Colors[e.ImageMemXfer.ImageData[_rowOffset+_colOffset](e.ImageMemXfer.ImageData[_rowOffset+_colOffset)];
-this._stream.Write(new byte[]() { _color.R,_color.G,_color.B },0,3);
+Color _color=this._palette.Colors[e.ImageMemXfer.ImageData[_rowOffset+_colOffset]];
+this._stream.Write(new byte[] { _color.R,_color.G,_color.B },0,3);
 ```
