@@ -6,11 +6,11 @@ This way is versatile and can be used for any capabilities. Following methods of
 * `object GetDefaultCap(TwCap)`
 * `void ResetCap(TwCap)`
 * `void SetCap(TwCap,object)`
-* `void SetCap(TwCap,object[]())`
+* `void SetCap(TwCap,object[])`
 * `void SetCap(TwCap,Twain32.Range)`
 * `void SetCap(TwCap,Twain32.Enumeration)`
 * `void SetConstraint(TwCap,object)`
-* `void SetConstraint(TwCap,object[]())`
+* `void SetConstraint(TwCap,object[])`
 * `void SetConstraint(TwCap,Twain32.Range)`
 * `void SetConstraint(TwCap,Twain32.Enumeration)`
 
