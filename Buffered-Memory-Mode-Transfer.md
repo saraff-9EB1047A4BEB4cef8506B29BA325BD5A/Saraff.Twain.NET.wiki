@@ -45,7 +45,7 @@ private void _twain32_MemXferEvent(object sender,Twain32.MemXferEventArgs e) {
                 switch(e.ImageInfo.BitsPerPixel) {
                     case 1:
                         for(int _mask=1; (_mask&0xff)!=0&&ii<e.ImageMemXfer.Columns; _mask<<=1,ii++) {
-                            this._stream.WriteByte((e.ImageMemXfer.ImageData[_rowOffset+_colOffset](_rowOffset+_colOffset)&_mask)!=0?byte.MaxValue:byte.MinValue);
+                            this._stream.WriteByte((e.ImageMemXfer.ImageData[_rowOffset+_colOffset]&_mask)!=0?byte.MaxValue:byte.MinValue);
                         }
                         _colOffset++;
                         ii--;
@@ -53,8 +53,8 @@ private void _twain32_MemXferEvent(object sender,Twain32.MemXferEventArgs e) {
                     case 8:
                     case 24:
                         if(e.ImageInfo.PixelType==TwPixelType.Palette) {
-                            Color _color=this._palette.Colors[e.ImageMemXfer.ImageData[_rowOffset+_colOffset](e.ImageMemXfer.ImageData[_rowOffset+_colOffset)];
-                            this._stream.Write(new byte[]() { _color.R,_color.G,_color.B },0,3);
+                            Color _color=this._palette.Colors[e.ImageMemXfer.ImageData[_rowOffset+_colOffset];
+                            this._stream.Write(new byte[] { _color.R,_color.G,_color.B },0,3);
                         } else {
                             this._stream.Write(e.ImageMemXfer.ImageData,_rowOffset+_colOffset,_bytesPerPixel);
                         }
