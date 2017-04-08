@@ -19,7 +19,7 @@ private void _twain32_XferDone(object sender,Twain32.XferDoneEventArgs e) {
             this.textBox1.AppendText("Extended Image Info:");
             var _extImageInfo=e.GetExtImageInfo(new TwEI[] { TwEI.BarCodeCount,TwEI.BarCodeType,TwEI.BarCodeTextLength,TwEI.Camera,TwEI.Frame,TwEI.PixelFlavor,TwEI.DocumentNumber });
 
-            #region Show info
+        #region Show info
 
             foreach(var _item in _extImageInfo) {
                 this.textBox1.AppendText(string.Format("{0}{1} = ",Environment.NewLine,_item.InfoId));
