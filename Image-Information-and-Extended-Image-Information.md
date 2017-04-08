@@ -17,15 +17,15 @@ private void _twain32_XferDone(object sender,Twain32.XferDoneEventArgs e) {
 
         if((this._twain32.IsCapSupported(TwCap.ExtImageInfo)&TwQC.Get)!=0) { // if extended image info support
             this.textBox1.AppendText("Extended Image Info:");
-            var _extImageInfo=e.GetExtImageInfo(new TwEI[]() { TwEI.BarCodeCount,TwEI.BarCodeType,TwEI.BarCodeTextLength,TwEI.Camera,TwEI.Frame,TwEI.PixelFlavor,TwEI.DocumentNumber });
+            var _extImageInfo=e.GetExtImageInfo(new TwEI[] { TwEI.BarCodeCount,TwEI.BarCodeType,TwEI.BarCodeTextLength,TwEI.Camera,TwEI.Frame,TwEI.PixelFlavor,TwEI.DocumentNumber });
 
             #region Show info
 
             foreach(var _item in _extImageInfo) {
                 this.textBox1.AppendText(string.Format("{0}{1} = ",Environment.NewLine,_item.InfoId));
                 if(_item.IsSuccess) {
-                    if(_item.Value is object[]()) {
-                        foreach(var _value in _item.Value as object[]()) {
+                    if(_item.Value is object[]) {
+                        foreach(var _value in _item.Value as object[]) {
                             this.textBox1.AppendText(string.Format("{0}; ",_value));
                         }
                     } else {
