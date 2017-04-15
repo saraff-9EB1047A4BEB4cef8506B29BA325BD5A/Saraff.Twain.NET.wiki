@@ -39,26 +39,26 @@ Below shown samples of using some capabilities.
 
 ```c#
 //Brightness
-if((this._twain32.Capabilities.Brightness.IsSupported(TwQC.Set))!=0) {
+if(this._twain32.Capabilities.Brightness.IsSupported(TwQC.Set)) {
     this._twain32.Capabilities.Brightness.Set(100f); //Allowed Values: -1000f to +1000f; Default Value: 0f;
 }
 ```
 
 ```c#
 //Contrast
-if((this._twain32.Capabilities.Contrast.IsSupported(TwQC.Set))!=0) {
+if(this._twain32.Capabilities.Contrast.IsSupported(TwQC.Set)) {
     this._twain32.Capabilities.Contrast.Set(-200f); //Allowed Values: -1000f to +1000f; Default Value: 0f;
 }
 ```
 
 ```c#
 //Feeder & Duplex
-if((this._twain32.Capabilities.Duplex.IsSupported(TwQC.GetCurrent))!=0) {
+if(this._twain32.Capabilities.Duplex.IsSupported(TwQC.GetCurrent)) {
     if(this._twain32.Capabilities.Duplex.GetCurrent()!=TwDX.None) {
-        if((this._twain32.Capabilities.FeederEnabled.IsSupported(TwQC.Set))!=0) {
+        if(this._twain32.Capabilities.FeederEnabled.IsSupported(TwQC.Set)) {
             this._twain32.Capabilities.FeederEnabled.Set(true);
 
-            if((this._twain32.Capabilities.DuplexEnabled.IsSupported(TwQC.Set))!=0) {
+            if(this._twain32.Capabilities.DuplexEnabled.IsSupported(TwQC.Set)) {
                 this._twain32.Capabilities.DuplexEnabled.Set(true);
             }
             this._twain32.Capabilities.XferCount.Set(-1);
