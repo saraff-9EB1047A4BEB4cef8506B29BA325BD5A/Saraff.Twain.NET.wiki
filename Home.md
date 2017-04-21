@@ -43,7 +43,7 @@ Saraff.Twain.NET is the skillful scanning component which allows you to control 
 **Figure 1 - Saraff.Twain.Sample2 on Windows 7**
 
 # TWAIN Specification 
-Saraff.Twain.NET implements [TWAIN 2.3 Specification](http://www.twain.org/specification/). Explanation of [specification](http://www.twain.org/specification/) is not the purpose of this project. Here will be explained features of the implementation of TWAIN specification.
+Saraff.Twain.NET implements [TWAIN 2.4 Specification](http://www.twain.org/specification/). Explanation of [specification](http://www.twain.org/specification/) is not the purpose of this project. Here will be explained features of the implementation of TWAIN specification.
 
 # Contents
 * Introduction
