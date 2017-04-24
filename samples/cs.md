@@ -1,5 +1,5 @@
 # Saraff.Twain.NET CS Samples
-Download [[Saraff.Twain.Samples.zip | content/Saraff.Twain.Samples.zip]] Simple, Advanced and Console samples
+Download [[Saraff.Twain.Samples.zip | files/Saraff.Twain.Samples.zip]] Simple, Advanced and Console samples
 
 [[images/cs1.jpg]]
 
