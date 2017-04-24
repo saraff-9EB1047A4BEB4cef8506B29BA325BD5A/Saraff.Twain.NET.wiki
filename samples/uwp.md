@@ -1,21 +1,18 @@
 # Saraff.Twain.NET UWP Samples (Universal Windows)
-Download [[Saraff.Twain.UwpSamples.zip | files/Saraff.Twain.UwpSamples.zip]] Saraff.Twain.NET UWP Samples (Universal Windows)
+Download [Saraff.Twain.UwpSamples.zip](https://goo.gl/Ssx4AZ) Saraff.Twain.NET UWP Samples (Universal Windows)
 
-[images/uwp-components.jpg]
+[[images/uwp-components.jpg]]
 
-*Figure 1 - Component Model of SampleSaraff.Twain.UwpSample1*
+**Figure 1 - Component Model of SampleSaraff.Twain.UwpSample1**
 
+[[images/wp_ss_20161015_0003_1.jpg]]
 
-[images/wp_ss_20161015_0003_1.jpg]
+**Figure 2 - Saraff.Twain.UwpSample1 on Windows 10 Mobile** ([[download fullsize image | images/wp_ss_20161015_0003.png]])
 
-*Figure 2 - Saraff.Twain.UwpSample1 on Windows 10 Mobile* ([download fullsize image | images/wp_ss_20161015_0003.png])
+[[images/wp_ss_20161015_0004_1.jpg]]
 
+**Figure 3 - Saraff.Twain.UwpSample1 on Windows 10 Mobile** ([[download fullsize image | images/wp_ss_20161015_0004.png]])
 
-[images/wp_ss_20161015_0004_1.jpg]
+[[images/wp_ss_20161015_0005_1.jpg]]
 
-*Figure 3 - Saraff.Twain.UwpSample1 on Windows 10 Mobile* ([download fullsize image | images/wp_ss_20161015_0004.png])
-
-
-[images/wp_ss_20161015_0005_1.jpg]
-
-*Figure 4 - Saraff.Twain.UwpSample1 on Windows 10 x64 and Windows 10 Mobile* ([download fullsize image | images/wp_ss_20161015_0005.png])
+**Figure 4 - Saraff.Twain.UwpSample1 on Windows 10 x64 and Windows 10 Mobile** ([[download fullsize image | images/wp_ss_20161015_0005.png]])
