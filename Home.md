@@ -28,7 +28,7 @@ Saraff.Twain.NET is the skillful scanning component which allows you to control 
 [NuGet package](https://www.nuget.org/packages/Saraff.Twain/) is available.
 
 ##  Samples:
-* [[Saraff.Twain.NET CS Samples | content/Saraff.Twain.Samples.zip]] **(UPDATED. 04.06.2016)** (Simple, Advanced and Console Samples)
+* [[Saraff.Twain.NET CS Samples | cs]] **(UPDATED. 04.06.2016)** (Simple, Advanced and Console Samples)
 * [[Saraff.Twain.NET Vb.net Samples | content/Saraff.Twain.VbSamples.zip]] **(UPDATED. 05.06.2016)** (Simple and Advanced Samples)
 * [[Saraff.Twain.NET WPF Samples | content/Saraff.Twain.WpfSamples.zip]] **(UPDATED. 22.10.2016)** (Simple, Advanced and Advanced Async Samples)
 * [[Saraff.Twain.NET Multithreading Samples | content/Saraff.Twain.MultithreadingSamples.zip]] **(NEW. 04.12.2016)** (Simple, Advanced and Console Samples)
