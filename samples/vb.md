@@ -1,5 +1,5 @@
 # Saraff.Twain.NET Vb.net Samples
-Download [[Saraff.Twain.VbSamples.zip | files/Saraff.Twain.VbSamples.zip]] Simple and Advanced Samples
+Download [Saraff.Twain.VbSamples.zip](https://goo.gl/V8vX10) Simple and Advanced Samples
 
 [[images/vb1.jpg]]
 
