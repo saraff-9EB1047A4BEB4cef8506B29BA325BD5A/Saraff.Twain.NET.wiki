@@ -1,5 +1,5 @@
 # Saraff.Twain.NET WPF Samples
-Download [[Saraff.Twain.WpfSamples.zip | files/Saraff.Twain.WpfSamples.zip]] Simple, Advanced and Advanced Async (.net 4.0 & .net 4.5.2) Samples
+Download [Saraff.Twain.WpfSamples.zip](https://goo.gl/sP3vL1) Simple, Advanced and Advanced Async (.net 4.0 & .net 4.5.2) Samples
 
 [[images/wpf1.jpg]]
 
