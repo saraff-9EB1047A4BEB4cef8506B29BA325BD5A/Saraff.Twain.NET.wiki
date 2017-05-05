@@ -33,11 +33,11 @@ Saraff.Twain.NET is the skillful scanning component which allows you to control 
 * [[Saraff.Twain.NET WPF Samples | wpf]] **(UPDATED. 22.10.2016)**[...](https://goo.gl/info/sP3vL1)
 * [[Saraff.Twain.NET Multithreading Samples | threading]] **(NEW. 04.12.2016)**[...](https://goo.gl/info/kqywGn)
 * [[Saraff.Twain.NET Outproc Samples | outproc]] **(UPDATED. 22.10.2016)**[...](https://goo.gl/info/tBmvjF)
-* [[Saraff.Twain.NET Service Samples | service]] **(UPDATED. 22.10.2016)**[...](https://goo.gl/info/OOcy6H)
+* [[Saraff.Twain.NET Service Samples | service]] **(UPDATED. 05.05.2017)**[...](https://goo.gl/info/OOcy6H)
 * [[Saraff.Twain.NET Web Samples | web]] **(UPDATED. 05.06.2016)**[...](https://goo.gl/info/eQk54c)
-* [[Saraff.Twain.NET Silverlight Samples | silverlight]] **(NEW. 28.02.2016)**[...](https://goo.gl/info/zIlqqy)
-* [[Saraff.Twain.NET UWP Samples (Universal Windows) | uwp]] **(NEW. 16.10.2016)**[...](https://goo.gl/info/Ssx4AZ)
-* [[Saraff.Twain.NET HTML Samples | html]] **(NEW. 24.04.2017)**[...](https://goo.gl/info/EgJ4cY)
+* [[Saraff.Twain.NET Silverlight Samples | silverlight]] **(UPDATED. 05.05.2017)**[...](https://goo.gl/info/zIlqqy)
+* [[Saraff.Twain.NET UWP Samples (Universal Windows) | uwp]] **(UPDATED. 05.05.2017)**[...](https://goo.gl/info/Ssx4AZ)
+* [[Saraff.Twain.NET HTML Samples | html]] **(UPDATED. 05.05.2017)**[...](https://goo.gl/info/EgJ4cY)
 
 [[content/Home_saraff_twain_sample2.jpg]]
 
