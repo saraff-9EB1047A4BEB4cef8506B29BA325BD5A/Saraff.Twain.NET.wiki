@@ -39,6 +39,7 @@ Saraff.Twain.NET is the skillful scanning component which allows you to control 
 * [[Saraff.Twain.NET Silverlight Samples | silverlight]] **(UPDATED. 05.05.2017)**[...](https://goo.gl/info/zIlqqy)
 * [[Saraff.Twain.NET UWP Samples (Universal Windows) | uwp]] **(UPDATED. 05.05.2017)**[...](https://goo.gl/info/Ssx4AZ)
 * [[Saraff.Twain.NET HTML Samples | html]] **(UPDATED. 05.05.2017)**[...](https://goo.gl/info/EgJ4cY)
+* [[Saraff.Twain.NET Dependency Injection Samples | di]] **(NEW. 21.08.2017)**[...](https://goo.gl/info/1iGKug)
 
 [[content/Home_saraff_twain_sample2.jpg]]
 
