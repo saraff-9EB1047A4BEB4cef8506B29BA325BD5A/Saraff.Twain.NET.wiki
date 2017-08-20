@@ -65,6 +65,7 @@ Saraff.Twain.NET implements [TWAIN 2.4 Specification](http://www.twain.org/speci
 	* [Options for Transferring Data](Options-for-Transferring-Data)
 		* [Native Mode Transfer](Native-Mode-Transfer)
 			* [Using a IStreamProvider for caching data of acquired image](Using-a-IStreamProvider-for-caching-data-of-acquired-image)
+			* [Using a IImageHandler for processing a acquired image data from unmanaged memory to a stream](Using-a-IImageHandler)
 		* [Disk File Mode Transfer](Disk-File-Mode-Transfer)
 		* [Buffered Memory Mode Transfer](Buffered-Memory-Mode-Transfer)
 		* [Buffered Memory Mode Transfer With File Format](Buffered-Memory-Mode-Transfer-With-File-Format)
